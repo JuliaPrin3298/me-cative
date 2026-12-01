@@ -25,9 +25,9 @@ Proporcionar uma experiência interativa que incentive a aprendizagem, a respons
 ## 🛠️ Tecnologias planejadas
 
 - Frontend: React + Vite
-- Linguagem: TypeScript ou JavaScript
-- Estilização: CSS ou Tailwind CSS
-- Backend: Node.js + Express
+- Linguagem: TypeScript
+- Estilização: CSS
+- Backend: Python
 - Banco de dados: PostgreSQL
 - Hospedagem: Vercel ou Netlify para o frontend e um serviço compatível para o backend.
 
