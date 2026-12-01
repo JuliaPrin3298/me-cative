@@ -24,11 +24,11 @@ Proporcionar uma experiência interativa que incentive a aprendizagem, a respons
 
 ## 🛠️ Tecnologias planejadas
 
-- Frontend: React + Vite
-- Linguagem: TypeScript
+- Frontend: React + Vite, TypeScript e Phaser
 - Estilização: CSS
-- Backend: Python
-- Banco de dados: PostgreSQL
+- Backend: Python com FastAPI
+- Servidor: Uvicorn
+- Banco de dados: SQLite e a LIB: SQLAlchemy
 - Hospedagem: Vercel ou Netlify para o frontend e um serviço compatível para o backend.
 
 As tecnologias e os serviços poderão ser ajustados durante o desenvolvimento.
